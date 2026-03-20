@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Special Offers - Flower Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #fff0f5, #ffe4ec);
+        }
+
+        /* Header */
+        header {
+            background-color: #ff4d88;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ff80aa;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-size: 30px;
+            color: #cc0066;
+        }
+
+        /* Offers Container */
+        .offers-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* Offer Card */
+        .offer-card {
+            background-color: white;
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .offer-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .offer-content {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .offer-content h3 {
+            color: #ff3385;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: gray;
+            margin-right: 8px;
+        }
+
+        .new-price {
+            color: #e6005c;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #ff4d88;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #cc0066;
+        }
+
+        /* Discount Badge */
+        .badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: #e6005c;
+            color: white;
+            padding: 5px 10px;
+            font-size: 14px;
+            border-radius: 20px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ff4d88;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .offers-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    🌸 Flower Shop - Special Offers 🌸
+</header>
+
+<h2 class="section-title">Limited Time Deals 💐</h2>
+
+<div class="offers-container">
+
+    <!-- Offer 1 -->
+    <div class="offer-card">
+        <div class="badge">30% OFF</div>
+        <img src="C:\Users\USER\Downloads\rose .jpeg" alt="Rose Bouquet">
+        <div class="offer-content">
+            <h3>Red Rose Bouquet</h3>
+            <p class="price">
+                <span class="old-price">₹999</span>
+                <span class="new-price">₹699</span>
+            </p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </div>
+
+    <!-- Offer 2 -->
+    <div class="offer-card">
+        <div class="badge">25% OFF</div>
+        <img src="C:\Users\USER\Downloads\Phone Link\61hLBtfdXfL._AC_UF894,1000_QL80_.jpg" alt="Tulip Flowers">
+        <div class="offer-content">
+            <h3> Tulips</h3>
+            <p class="price">
+                <span class="old-price">₹1200</span>
+                <span class="new-price">₹899</span>
+            </p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </div>
+
+    <!-- Offer 3 -->
+    <div class="offer-card">
+        <div class="badge">40% OFF</div>
+        <img src= "C:\Users\USER\Downloads\Phone Link\IMG_20260302_133612.jpg" alt="Wedding Bouquet">
+        <div class="offer-content">
+            <h3>Wedding Special Bouquet</h3>
+            <p class="price">
+                <span class="old-price">₹1999</span>
+                <span class="new-price">₹1199</span>
+            </p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </div>
+
+<!-- Offer 4 -->
+    <div class="offer-card">
+        <div class="badge">50% OFF</div>
+        <img src= "C:\Users\USER\Downloads\Phone Link\Summer-Foreve-Flowering-Real-Touch-Artificial-Flower-Arrangement.jpg" alt="Wedding Bouquet">
+        <div class="offer-content">
+            <h3>Frangipani Bouquet</h3>
+            <p class="price">
+                <span class="old-price">₹2500</span>
+                <span class="new-price">₹1250</span>
+            </p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </div>
+
+<!-- Offer 5-->
+    <div class="offer-card">
+        <div class="badge">20% OFF</div>
+        <img src= "C:\Users\USER\Downloads\10.jpeg" alt="Wedding Bouquet">
+        <div class="offer-content">
+            <h3>Peonies Flowers</h3>
+            <p class="price">
+                <span class="old-price">₹2000</span>
+                <span class="new-price">₹1600</span>
+            </p>
+                <a href="#" class="btn">Shop Now</a>
+
+            
+
+
+        </div>
+    </div>
+<!-- Offer 6-->
+    <div class="offer-card">
+        <div class="badge">45% OFF</div>
+        <img src= "C:\Users\USER\Downloads\white3.jpeg" alt="Wedding Bouquet">
+        <div class="offer-content">
+            <h3>White Lily Flowers</h3>
+            <p class="price">
+                <span class="old-price">₹3000</span>
+                <span class="new-price">₹1650</span>
+
+            </p>
+           <a href="#" class="btn">Shop Now</a>
+
+
+        </div>
+    </div>
+
+
+
+</div>
+
+<footer>
+    © 2026 Flower Shop | Designed with ❤️
+</footer>
+
+</body>
+</html>

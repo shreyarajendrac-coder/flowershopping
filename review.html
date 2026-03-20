@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Flower Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #fff0f5, #ffe6f0);
+}
+
+/* Header */
+header{
+    background:#ff4d88;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Navigation */
+nav{
+    background:#ff80aa;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* About Section */
+.about-section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.about-section h2{
+    color:#cc0066;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.about-section p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.6;
+    color:#444;
+}
+
+/* Reviews Section */
+.review-section{
+    padding:40px 20px;
+    background:white;
+}
+
+.review-section h2{
+    text-align:center;
+    color:#cc0066;
+    margin-bottom:30px;
+}
+
+.review-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.review-card{
+    width:300px;
+    background:#fff0f5;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+}
+
+.review-card h4{
+    color:#ff3385;
+    margin-bottom:10px;
+}
+
+.stars{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.review-card p{
+    font-size:15px;
+    color:#555;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#ff4d88;
+    color:white;
+    margin-top:30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .review-container{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    🌸 Flower Shop - About Us 🌸
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="offers.html">Offers</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- About Section -->
+<section class="about-section">
+    <h2>About Our Flower Shop 💐</h2>
+    <p>
+        Welcome to our Flower Shop! We provide fresh, beautiful, and high-quality flowers
+        for every special occasion. From birthday bouquets to wedding decorations,
+        we make your moments more colorful and memorable.
+        <br><br>
+        Our mission is to deliver happiness with every flower. We carefully select
+        and design each bouquet with love and creativity. Customer satisfaction is
+        our first priority.
+    </p>
+</section>
+
+<!-- Review Section -->
+<section class="review-section">
+    <h2>What Our Customers Say 🌟</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <h4>Priya Sharma</h4>
+            <div class="stars">★★★★★</div>
+            <p>
+                The flowers were very fresh and beautifully arranged.
+                Delivery was on time. I highly recommend this shop!
+            </p>
+        </div>
+
+        <div class="review-card">
+            <h4>Rahul Patil</h4>
+            <div class="stars">★★★★☆</div>
+            <p>
+                Amazing quality and affordable prices.
+                My wife loved the surprise bouquet!
+            </p>
+        </div>
+
+        <div class="review-card">
+            <h4>Sneha Kulkarni</h4>
+            <div class="stars">★★★★★</div>
+            <p>
+                Excellent customer service and fast delivery.
+                I will definitely order again.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Flower Shop | Designed with ❤️
+</footer>
+
+</body>
+</html>
